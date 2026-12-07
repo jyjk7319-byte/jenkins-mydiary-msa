@@ -37,7 +37,7 @@ services:
    
  mydiary-front: 
   build:
-   context: ./my-diary-front
+   context: .
    dockerfile: Dockerfile 
   container_name: rolling-front 
   restart: always 
