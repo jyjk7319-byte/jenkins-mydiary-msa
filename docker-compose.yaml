@@ -20,9 +20,7 @@ services:
    - --collation-server=utf8_general_ci 
  
  mydiary-back: 
-  build:
-   context: ./my-diary-back
-   dockerfile: Dockerfile 
+  image: my-diary-3-mydiary-back 
   container_name: rolling-server 
   restart: always 
   depends_on: 
